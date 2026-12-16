@@ -1,0 +1,30 @@
+.container {
+box-sizing:border-box;
+  height: 400px;
+  width: 600px;
+  margin: auto;
+  padding: 10px;
+  border: 1px solid black;
+}
+
+.inner-box {
+  display: inline-block;
+  height: 200px;
+  width: 150px;
+  padding: 5px;
+  margin:auto;
+  border: 1px solid black;
+  text-align: center;
+}
+
+.inner-box.inner1 {
+    background-color: pink;
+}
+
+.inner-box.inner2 {
+    background-color: red;
+}
+
+.inner-box.inner3 {
+    background-color: blue;
+}
